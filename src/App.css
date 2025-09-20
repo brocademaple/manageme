@@ -1,0 +1,35 @@
+#root {
+.App {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* 表格样式优化 */
+.ant-table {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+}
+
+/* 按钮样式 */
+.add-task-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+}
+
+/* 模态框样式 */
+.ant-modal-content {
+  border-radius: 12px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+  .ant-table {
+    font-size: 12px;
+  }
+}
